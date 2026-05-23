@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript DOM Practice</title>
+
+  <style>
+
+    body{
+      font-family: Arial;
+      background:#f4f4f4;
+      padding:20px;
+      line-height:1.8;
+    }
+
+    h1{
+      color:darkblue;
+    }
+
+    .box{
+      background:white;
+      padding:20px;
+      margin-bottom:20px;
+      border-radius:10px;
+    }
+
+    button{
+      padding:10px 15px;
+      margin:5px;
+      cursor:pointer;
+    }
+
+    .active{
+      background:green;
+      color:white;
+      padding:10px;
+    }
+
+  </style>
+
+</head>
+<body>
+
+  <h1>JavaScript DOM Complete Practice</h1>
+
+  <!-- Arrow Functions -->
+  <div class="box">
+
+    <h2>1. Arrow Functions</h2>
+
+    <p>
+      Arrow Function JavaScript ka modern function syntax hai.
+      Isse short aur easy way mein function likhte hain.
+    </p>
+
+    <button onclick="showMessage()">
+      Run Arrow Function
+    </button>
+
+  </div>
+
+
+  <!-- DOM Introduction -->
+  <div class="box">
+
+    <h2 id="heading">2. DOM Introduction</h2>
+
+    <p>
+      DOM ka matlab Document Object Model hota hai.
+      JavaScript HTML elements ko access aur change kar sakti hai.
+    </p>
+
+    <button onclick="domIntro()">
+      Run DOM Intro
+    </button>
+
+  </div>
+
+
+  <!-- querySelector -->
+  <div class="box">
+
+    <h2>3. querySelector</h2>
+
+    <p class="para">
+      querySelector first matching element select karta hai.
+    </p>
+
+    <button onclick="useQuerySelector()">
+      Run querySelector
+    </button>
+
+  </div>
+
+
+  <!-- getElementById -->
+  <div class="box">
+
+    <h2>4. getElementById</h2>
+
+    <p id="demo">
+      This element has an ID.
+    </p>
+
+    <button onclick="useGetElementById()">
+      Run getElementById
+    </button>
+
+  </div>
+
+
+  <!-- getElementsByTagName -->
+  <div class="box">
+
+    <h2>5. getElementsByTagName</h2>
+
+    <h3>HTML</h3>
+    <h3>CSS</h3>
+    <h3>JavaScript</h3>
+
+    <button onclick="useTagName()">
+      Run getElementsByTagName
+    </button>
+
+  </div>
+
+
+  <!-- textContent -->
+  <div class="box">
+
+    <h2>6. textContent</h2>
+
+    <div id="textContentBox">
+      Hello <b>World</b>
+    </div>
+
+    <button onclick="showTextContent()">
+      Run textContent
+    </button>
+
+  </div>
+
+
+  <!-- innerText -->
+  <div class="box">
+
+    <h2>7. innerText</h2>
+
+    <div id="innerTextBox">
+      Welcome to JavaScript
+    </div>
+
+    <button onclick="showInnerText()">
+      Run innerText
+    </button>
+
+  </div>
+
+
+  <!-- innerHTML -->
+  <div class="box">
+
+    <h2>8. innerHTML</h2>
+
+    <div id="htmlBox">
+      <b>Bold Text</b>
+    </div>
+
+    <button onclick="showInnerHTML()">
+      Run innerHTML
+    </button>
+
+  </div>
+
+
+  <!-- createElement -->
+  <div class="box">
+
+    <h2>9. createElement</h2>
+
+    <p>
+      createElement new HTML element banata hai.
+    </p>
+
+    <button onclick="createNewElement()">
+      Create Element
+    </button>
+
+    <div id="newElementArea"></div>
+
+  </div>
+
+
+  <!-- appendChild -->
+  <div class="box">
+
+    <h2>10. appendChild</h2>
+
+    <ul id="list">
+      <li>HTML</li>
+      <li>CSS</li>
+    </ul>
+
+    <button onclick="appendItem()">
+      Append Child
+    </button>
+
+  </div>
+
+
+  <!-- removeChild -->
+  <div class="box">
+
+    <h2>11. removeChild</h2>
+
+    <ul id="removeList">
+      <li>Apple</li>
+      <li>Mango</li>
+      <li>Banana</li>
+    </ul>
+
+    <button onclick="removeItem()">
+      Remove Child
+    </button>
+
+  </div>
+
+
+  <!-- classList -->
+  <div class="box">
+
+    <h2>12. classList</h2>
+
+    <p>
+      classList classes ko add/remove karne ke liye use hota hai.
+    </p>
+
+  </div>
+
+
+  <!-- add -->
+  <div class="box">
+
+    <h2>13. classList add</h2>
+
+    <h3 id="addClassHeading">
+      Add Class Example
+    </h3>
+
+    <button onclick="addClass()">
+      Add Class
+    </button>
+
+  </div>
+
+
+  <!-- remove -->
+  <div class="box">
+
+    <h2>14. classList remove</h2>
+
+    <h3 id="removeClassHeading" class="active">
+      Remove Class Example
+    </h3>
+
+    <button onclick="removeClassName()">
+      Remove Class
+    </button>
+
+  </div>
+
+
+  <!-- Style via JS -->
+  <div class="box">
+
+    <h2>15. Style via JavaScript</h2>
+
+    <h3 id="styleHeading">
+      Change My Style
+    </h3>
+
+    <button onclick="changeStyle()">
+      Change Style
+    </button>
+
+  </div>
+
+
+  <script src="./app.js"></script>
+
+</body>
+</html>
